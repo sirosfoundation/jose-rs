@@ -62,7 +62,7 @@ pub const MAX_KEY_DER_BYTES: usize = 64 * 1024;
 /// JSON decoding runs. Set to 1 MiB, which comfortably exceeds any
 /// realistic JOSE token (RFC 7519 §2 notes that JWTs are compact
 /// precisely to fit HTTP Authorization headers, URLs, and POST bodies).
-pub const MAX_TOKEN_BYTES: usize = 1024 * 1024;
+pub const MAX_TOKEN_BYTES: usize = 4 * 1024 * 1024;
 
 /// The exact message raised when a signature fails to verify.
 ///
